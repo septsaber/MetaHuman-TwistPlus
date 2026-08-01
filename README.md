@@ -102,6 +102,8 @@ Provided as-is. This came out of production on our own project and is shared in 
 
 If you want to talk about it, our Discord is here: https://discord.com/invite/h3YBzBjTPd — please use the **#technical-exchange** channel, since the server is primarily for the game.
 
+Shared as a learning reference. This builds on Epic's MetaHuman Control Rig and is subject to Epic's licensing terms — check them before using this in a commercial project.
+
 ---
 
 ## Credits
