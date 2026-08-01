@@ -6,6 +6,12 @@ A drop-in enhancement for the native MetaHuman Control Rig, focused on limb twis
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/a80acdc3-65ce-4ca9-940c-2e26369173fc
+
+---
+
 ## If you've hit any of these, this is for you
 
 - The elbow or knee shifts slightly when you switch from FK to IK
