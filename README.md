@@ -111,3 +111,27 @@ Shared as a learning reference. This builds on Epic's MetaHuman Control Rig and 
 Built by Shen Haoqing at Zero String Studio while working on *Ripple Lane 101: Moments with You*.
 
 The character in the demo footage is from that project — [Steam page](https://store.steampowered.com/app/4952500/101/?utm_source=github&utm_campaign=twistplus).
+
+
+## Installation
+
+### Requirements
+
+- **Unreal Engine 5.7+** (the `.uasset` was saved in UE 5.7 and will not load in earlier versions)
+- Built-in plugins enabled: **ControlRig** and **ControlRigSpline**
+
+### Setup
+
+1. Place `CR_MetaHuman_TwistPlus.uasset` at this exact path in your project:
+
+   ```text
+   <YourProject>/Content/CommunityRig/CR_MetaHuman_TwistPlus.uasset
+   ```
+
+   > **Important:** Do not copy the `.uasset` directly into a different `Content/` subfolder via Windows Explorer / Finder. Unreal's RigVM stores the asset's full package path (`/Game/CommunityRig/CR_MetaHuman_TwistPlus`) inside internal function reference nodes and will not auto-remap them on load, causing `missing function` compile errors.
+
+2. Open your project and verify that `CR_MetaHuman_TwistPlus` compiles with no errors.
+3. If you want to move the asset to another folder, **move it inside Unreal Editor's Content Browser** and save — the editor will rewrite all internal function references automatically.
+4. *(Optional)* In **Preview Scene Settings**, assign your own MetaHuman body Skeletal Mesh if the preview viewport appears without a mesh.
+
+---
